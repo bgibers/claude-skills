@@ -1,0 +1,54 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Personal Claude Code plugin with development, frontend, and security skills plus supporting agents and commands",
+  "author": {
+    "name": "Brendan Giberson"
+  },
+  "homepage": "https://github.com/bgibers/claude-skills",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "agents",
+    "development",
+    "security",
+    "frontend",
+    "web3",
+    "epistemic-humility"
+  ],
+  "license": "MIT",
+  "agents": [
+    "./agents/agent-orchestrator.md",
+    "./agents/code-explainer.md",
+    "./agents/context-loader.md",
+    "./agents/performance-analyzer.md",
+    "./agents/prompt-engineer.md",
+    "./agents/refactorer.md",
+    "./agents/researcher.md",
+    "./agents/security-analyzer.md",
+    "./agents/style-enforcer.md",
+    "./agents/test-writer.md"
+  ],
+  "commands": [
+    "./commands/claude-init-plus.md",
+    "./commands/update-claude-md.md"
+  ],
+  "skills": [
+    "./development/general/analyze-code",
+    "./development/general/analyze-tech-debt",
+    "./development/general/diagram-excalidraw",
+    "./development/general/explore-codebase",
+    "./development/general/generate-tests",
+    "./development/general/optimize-prompt",
+    "./development/general/refactor-code",
+    "./development/general/research-topic",
+    "./development/general/setup-repository",
+    "./development/general/spec-interview",
+    "./development/general/update-claude-docs",
+    "./development/frontend/ga4-analytics",
+    "./development/frontend/nextjs-seo",
+    "./development/frontend/web3-frontend",
+    "./development/security/seal-framework",
+    "./development/security/sharp-edges"
+  ]
+}
