@@ -167,19 +167,20 @@ plugins/
 ├── commands/                      # 2 slash commands
 ├── hooks/                         # Session hooks
 └── development/                   # Skills
-    ├── general/                   # 11 skills — code analysis, refactoring, tests, docs
+    ├── general/                   # 12 skills — code analysis, refactoring, tests, docs, wiki
     ├── frontend/                  # 3 skills — SEO, analytics, Web3 UI
     └── security/                  # 2 skills — SEAL framework, API sharp-edges
 ```
 
 ### Skills
 
-**General Development (11)**
+**General Development (12)**
 - `analyze-code` — Comprehensive code explanation and analysis
 - `analyze-tech-debt` — Technical debt assessment and remediation plans
 - `diagram-excalidraw` — Generate Excalidraw architecture diagrams
 - `explore-codebase` — Understand how a codebase works
 - `generate-tests` — Comprehensive test generation
+- `llm-wiki` — Bootstrap, ingest into, and maintain persistent Obsidian knowledge wikis
 - `optimize-prompt` — Prompt engineering optimization
 - `refactor-code` — Safe refactoring with pattern application
 - `research-topic` — External documentation and best practices
